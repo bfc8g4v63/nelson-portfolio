@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Nelson Hsieh 的數位整合工程作品集：從生產管理、桌面工具到資料平台。" />
+    <meta name="theme-color" content="#06111f" />
+    <title>Nelson Hsieh | 數位整合工程作品集</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="Nelson Hsieh 首頁">NELSON <span>HSIEH</span></a>
+      <nav class="nav-links" aria-label="主要導覽">
+        <a href="#projects">專案里程碑</a>
+        <a href="#growth">技術成長</a>
+        <a href="#roadmap">未來藍圖</a>
+      </nav>
+      <a class="header-cta" href="#contact">一起合作 <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero section-shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> DIGITAL TRANSFORMATION ENGINEER</p>
+          <h1 id="hero-title">把流程，<br /><em>變成可擴展的系統。</em></h1>
+          <p class="hero-intro">我把現場需求、桌面工具與資料流程串接成可靠的數位工作方式，讓團隊能更專注在真正重要的決策。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">查看專案 <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="#contact">聯絡我 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="工程概況">
+          <div class="role-line"><span class="status-dot"></span> AVAILABLE FOR NEW CHALLENGES</div>
+          <div class="hero-role"><span>01</span><div><strong>Forward Deployed</strong><small>前線部署工程</small></div></div>
+          <div class="hero-role"><span>02</span><div><strong>Digital Integration</strong><small>數位整合工程</small></div></div>
+          <div class="coordinate-grid" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <p class="hero-location">TAIPEI, TW · UTC +08:00</p>
+        </div>
+      </section>
+
+      <section class="metrics-band section-shell" aria-label="工作成果摘要">
+        <article class="metric"><span class="metric-icon calendar">▦</span><div><strong data-count="19" data-suffix=" 個月+">19 個月+</strong><small>投入開發旅程</small></div></article>
+        <article class="metric"><span class="metric-icon code">&lt;/&gt;</span><div><strong data-count="30000" data-suffix="+">30,000+</strong><small>程式碼提交</small></div></article>
+        <article class="metric"><span class="metric-icon time">◷</span><div><strong data-count="2500" data-suffix="+">2,500+</strong><small>開發投入時數</small></div></article>
+        <article class="metric"><span class="metric-icon trophy">♜</span><div><strong data-count="10" data-suffix="+">10+</strong><small>專案完成數</small></div></article>
+        <article class="metric"><span class="metric-icon data">≋</span><div><strong data-count="500" data-suffix="+">500+</strong><small>問題排除紀錄</small></div></article>
+      </section>
+
+      <section class="projects section-shell" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span></span> SELECTED WORK</p><h2 id="projects-title">PROJECT <em>MILESTONES</em></h2></div>
+          <p>由現場痛點出發，<br />持續交付可落地的工具與平台。</p>
+        </div>
+        <div class="project-track">
+          <article class="project-card mint" data-project="pms" tabindex="0">
+            <div class="project-top"><time>2025.04 — 2025.12</time><span class="tag done">已完成</span></div>
+            <span class="project-number">01</span><div class="project-icon">⌘</div>
+            <h3>PMS</h3><p class="project-subtitle">生產管理平台</p>
+            <span class="tech-pill">Desktop App · Tkinter</span>
+            <ul><li>生產管理與 SOP 流程</li><li>權限與帳號管理</li><li>資料處理及報表</li></ul>
+            <footer><span>Python</span><span>JSON</span><button aria-label="查看 PMS 詳情">↗</button></footer>
+          </article>
+          <article class="project-card violet" data-project="enum" tabindex="0">
+            <div class="project-top"><time>2025.07 — 2025.08</time></div>
+            <span class="project-number">02</span><div class="project-icon">◈</div>
+            <h3>EnumGuardian</h3><p class="project-subtitle">USB 裝置管理工具</p>
+            <span class="tech-pill">Desktop App · Tkinter</span>
+            <ul><li>USB / ENUM 管理</li><li>Registry 操作</li><li>自動化排程</li></ul>
+            <footer><span>Python</span><span>Windows</span><button aria-label="查看 EnumGuardian 詳情">↗</button></footer>
+          </article>
+          <article class="project-card blue" data-project="network" tabindex="0">
+            <div class="project-top"><time>2025.08 — 2025.09</time></div>
+            <span class="project-number">03</span><div class="project-icon">◎</div>
+            <h3>Automatic Internet</h3><p class="project-subtitle">網路診斷工具</p>
+            <span class="tech-pill">CLI Tool</span>
+            <ul><li>Ping / Traceroute</li><li>網路狀態監控</li><li>結果報表輸出</li></ul>
+            <footer><span>Python</span><span>CLI</span><button aria-label="查看網路診斷工具詳情">↗</button></footer>
+          </article>
+          <article class="project-card amber" data-project="label" tabindex="0">
+            <div class="project-top"><time>2025.09 — 2025.10</time></div>
+            <span class="project-number">04</span><div class="project-icon">◇</div>
+            <h3>Label Generator</h3><p class="project-subtitle">標籤產生工具</p>
+            <span class="tech-pill">Desktop App · PyQt6</span>
+            <ul><li>標籤格式產生</li><li>Excel / CSV 匯入匯出</li><li>批次產生與列印</li></ul>
+            <footer><span>Python</span><span>PyQt6</span><button aria-label="查看標籤產生工具詳情">↗</button></footer>
+          </article>
+          <article class="project-card teal" data-project="ttl" tabindex="0">
+            <div class="project-top"><time>2025.09 — 2026.03</time></div>
+            <span class="project-number">05</span><div class="project-icon">⌁</div>
+            <h3>TTL_PASS</h3><p class="project-subtitle">Wi-Fi 不計量工具</p>
+            <span class="tech-pill">CLI Tool</span>
+            <ul><li>TTL 封包處理技術</li><li>Wi-Fi 流量優化</li><li>連線與監控控制</li></ul>
+            <footer><span>Python</span><span>Networking</span><button aria-label="查看 TTL_PASS 詳情">↗</button></footer>
+          </article>
+          <article class="project-card red" data-project="cr" tabindex="0">
+            <div class="project-top"><time>2025.11 — 2026.03</time></div>
+            <span class="project-number">06</span><div class="project-icon">▤</div>
+            <h3>CR 報價系統</h3><p class="project-subtitle">會員管理系統</p>
+            <span class="tech-pill">Web App</span>
+            <ul><li>報價單管理</li><li>會員帳號管理</li><li>資料統計與查詢</li></ul>
+            <footer><span>Python</span><span>Flask</span><button aria-label="查看 CR 報價系統詳情">↗</button></footer>
+          </article>
+          <article class="project-card purple" data-project="tbh" tabindex="0">
+            <div class="project-top"><time>2026.06 — 2026.07</time></div>
+            <span class="project-number">07</span><div class="project-icon">◔</div>
+            <h3>TBH 偏好眠</h3><p class="project-subtitle">遊戲自動化工具</p>
+            <span class="tech-pill">Desktop App · PyQt6</span>
+            <ul><li>遊戲自動存倉</li><li>圖像辨識（OCR）</li><li>自動化腳本控制</li></ul>
+            <footer><span>Python</span><span>OpenCV</span><button aria-label="查看 TBH 偏好眠詳情">↗</button></footer>
+          </article>
+          <article class="project-card azure" data-project="family" tabindex="0">
+            <div class="project-top"><time>2026.07 — 2026.07</time></div>
+            <span class="project-number">08</span><div class="project-icon">♧</div>
+            <h3>Family Event</h3><p class="project-subtitle">家族活動網站</p>
+            <span class="tech-pill">Website</span>
+            <ul><li>活動公告與報名</li><li>成員管理</li><li>活動相簿</li></ul>
+            <footer><span>HTML / CSS</span><span>JavaScript</span><button aria-label="查看 Family Event 詳情">↗</button></footer>
+          </article>
+          <article class="project-card lime active" data-project="iem" tabindex="0">
+            <div class="project-top"><time>2026.06.15 — NOW</time><span class="tag active-tag">進行中</span></div>
+            <span class="project-number">09</span><div class="project-icon">▱</div>
+            <h3>IEM Platform</h3><p class="project-subtitle">營運資料整合平台</p>
+            <span class="tech-pill">Enterprise System · PyQt6</span>
+            <ul><li>NS 資料整合與 ETL</li><li>Dashboard 視覺化</li><li>批次排程與資料同步</li></ul>
+            <footer><span>Python</span><span>PostgreSQL</span><button aria-label="查看 IEM Platform 詳情">↗</button></footer>
+          </article>
+        </div>
+        <div class="timeline" aria-hidden="true"><div></div><span>2025.04</span><span>2025.07</span><span>2025.08</span><span>2025.09</span><span>2025.11</span><span>2026.06</span><span>2026.07</span><span>NOW</span></div>
+      </section>
+
+      <section class="dashboard section-shell" id="growth">
+        <article class="panel growth-panel">
+          <div class="panel-heading"><div><p class="eyebrow"><span></span> LEARNING VELOCITY</p><h2>TECH STACK <em>GROWTH</em></h2></div><p>技術成長軌跡</p></div>
+          <div class="chart-legend" aria-label="圖表圖例"><span class="python">● Python</span><span class="gui">● GUI Frameworks</span><span class="data">● Database</span><span class="etl">● ETL / Data Pipeline</span><span class="api">● API Integration</span><span class="arch">● System Architecture</span></div>
+          <svg class="growth-chart" viewBox="0 0 720 300" role="img" aria-label="技術能力成長曲線">
+            <g class="chart-grid"><line x1="45" y1="20" x2="700" y2="20"/><line x1="45" y1="85" x2="700" y2="85"/><line x1="45" y1="150" x2="700" y2="150"/><line x1="45" y1="215" x2="700" y2="215"/><line x1="45" y1="280" x2="700" y2="280"/></g>
+            <g class="chart-labels"><text x="10" y="24">100</text><text x="20" y="89">75</text><text x="20" y="154">50</text><text x="20" y="219">25</text><text x="32" y="284">0</text><text x="45" y="298">24/12</text><text x="175" y="298">25/04</text><text x="305" y="298">25/08</text><text x="435" y="298">25/12</text><text x="565" y="298">26/04</text><text x="665" y="298">26/07</text></g>
+            <path class="chart-line python-line" d="M45 250 L110 232 L175 190 L240 125 L305 75 L370 52 L435 40 L500 33 L565 29 L630 25 L695 23"/><path class="chart-line gui-line" d="M45 252 L110 240 L175 210 L240 165 L305 125 L370 100 L435 82 L500 69 L565 61 L630 56 L695 52"/><path class="chart-line data-line" d="M45 255 L110 251 L175 232 L240 195 L305 158 L370 130 L435 109 L500 91 L565 81 L630 74 L695 68"/><path class="chart-line etl-line" d="M45 260 L110 258 L175 246 L240 218 L305 188 L370 160 L435 137 L500 118 L565 99 L630 84 L695 76"/><path class="chart-line api-line" d="M45 265 L110 260 L175 252 L240 232 L305 205 L370 175 L435 151 L500 129 L565 110 L630 96 L695 87"/><path class="chart-line arch-line" d="M45 275 L110 270 L175 265 L240 255 L305 240 L370 220 L435 198 L500 177 L565 160 L630 142 L695 126"/>
+            <g class="chart-dots python-dots"></g><g class="chart-dots gui-dots"></g><g class="chart-dots data-dots"></g><g class="chart-dots etl-dots"></g><g class="chart-dots api-dots"></g><g class="chart-dots arch-dots"></g>
+          </svg>
+          <div class="chart-note"><span>—　已投入技術（Current Skills）</span><span>- -　規劃中技術（Planned Skills）</span></div>
+        </article>
+
+        <article class="panel skills-panel">
+          <div class="panel-heading"><div><p class="eyebrow"><span></span> PRACTICAL CAPABILITY</p><h2>TECHNICAL <em>SKILLS</em></h2></div><p>自評熟練度</p></div>
+          <div class="skill-list">
+            <div class="skill-row"><span>Python</span><div class="skill-bar"><i style="--level:95%"></i></div><b>95</b></div>
+            <div class="skill-row"><span>GUI Frameworks</span><div class="skill-bar"><i style="--level:92%"></i></div><b>92</b></div>
+            <div class="skill-row"><span>PostgreSQL / SQLite</span><div class="skill-bar"><i style="--level:91%"></i></div><b>91</b></div>
+            <div class="skill-row"><span>ETL / Data Pipeline</span><div class="skill-bar"><i style="--level:90%"></i></div><b>90</b></div>
+            <div class="skill-row"><span>System Architecture</span><div class="skill-bar"><i style="--level:88%"></i></div><b>88</b></div>
+            <div class="skill-row"><span>API Integration</span><div class="skill-bar"><i style="--level:85%"></i></div><b>85</b></div>
+            <div class="skill-row"><span>Git / CI Automation</span><div class="skill-bar"><i style="--level:85%"></i></div><b>85</b></div>
+            <div class="skill-row"><span>Deployment</span><div class="skill-bar"><i style="--level:78%"></i></div><b>78</b></div>
+          </div>
+          <div class="planned-skills"><p>PLANNED EXPLORATION</p><span>Industrial IoT</span><span>MQTT</span><span>PLC / RFID</span><span>AI / AI Agent</span></div>
+        </article>
+
+        <aside class="right-rail">
+          <article class="panel kpi-panel">
+            <div class="panel-heading"><div><p class="eyebrow"><span></span> DELIVERY SNAPSHOT</p><h2>JOURNEY <em>KPIs</em></h2></div></div>
+            <div class="kpi-grid">
+              <div><i>▦</i><strong>1 年 7 個月+</strong><small>開發經驗</small></div><div><i>&lt;/&gt;</i><strong>30,000+</strong><small>Git Commits</small></div><div><i>▣</i><strong>10+</strong><small>專案完成</small></div><div><i>≋</i><strong>300+</strong><small>資料表規劃</small></div><div><i>◷</i><strong>2,500+</strong><small>開發時數</small></div><div><i>◉</i><strong>500+</strong><small>Issues Solved</small></div><div><i>▱</i><strong>8+</strong><small>桌面 / Web Apps</small></div><div><i>◈</i><strong>15+</strong><small>技術模組</small></div>
+            </div>
+          </article>
+          <article class="panel roadmap-panel" id="roadmap">
+            <div class="panel-heading"><div><p class="eyebrow"><span></span> NEXT HORIZON</p><h2>FUTURE <em>ROADMAP</em></h2></div></div>
+            <ol class="roadmap"><li><i>▱</i><span>IEM Platform<small>持續優化</small></span></li><li><i>⌁</i><span>IoT / MQTT<small>整合應用</small></span></li><li><i>◈</i><span>PLC / RFID<small>設備整合</small></span></li><li><i>✦</i><span>AI / AI Agent<small>數據分析與預測</small></span></li><li><i>♧</i><span>團隊協作與流程</span></li></ol>
+          </article>
+        </aside>
+      </section>
+
+      <section class="contact section-shell" id="contact" aria-labelledby="contact-title">
+        <p class="eyebrow"><span></span> LET'S BUILD SOMETHING USEFUL</p>
+        <h2 id="contact-title">下一個流程改善，<br /><em>從一次對話開始。</em></h2>
+        <a class="button button-primary" href="mailto:x0925234139@gmail.com">寄送 Email <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell"><span>© <span id="year"></span> NELSON HSIEH</span><span>DESIGNED FOR CLARITY · BUILT FOR DELIVERY</span><a href="#top">BACK TO TOP ↑</a></footer>
+
+    <dialog class="project-dialog" id="project-dialog">
+      <button class="dialog-close" aria-label="關閉視窗">×</button>
+      <p class="eyebrow"><span></span> PROJECT DETAIL</p>
+      <h2 id="dialog-title"></h2><p id="dialog-subtitle" class="dialog-subtitle"></p><p id="dialog-description"></p>
+      <div id="dialog-tags" class="dialog-tags"></div>
+    </dialog>
+  </body>
+</html>
