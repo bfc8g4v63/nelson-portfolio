@@ -33,6 +33,52 @@ document.querySelectorAll('.project-card').forEach((card) => {
 closeDialog.addEventListener('click', () => dialog.close());
 dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
 
+const projectTrack = document.querySelector('.project-track');
+const scrollProjects = (direction) => {
+  projectTrack.scrollBy({ left: direction * Math.max(projectTrack.clientWidth * .72, 420), behavior: 'smooth' });
+};
+document.querySelectorAll('.project-nav').forEach((button) => {
+  button.addEventListener('click', () => scrollProjects(Number(button.dataset.direction)));
+});
+projectTrack.addEventListener('keydown', (event) => {
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.preventDefault();
+    scrollProjects(event.key === 'ArrowLeft' ? -1 : 1);
+  }
+});
+projectTrack.addEventListener('wheel', (event) => {
+  if (Math.abs(event.deltaY) > Math.abs(event.deltaX)) {
+    event.preventDefault();
+    projectTrack.scrollLeft += event.deltaY;
+  }
+}, { passive: false });
+let dragStartX = 0;
+let dragStartScroll = 0;
+let dragged = false;
+projectTrack.addEventListener('pointerdown', (event) => {
+  if (event.pointerType === 'mouse' && event.button !== 0) return;
+  dragStartX = event.clientX;
+  dragStartScroll = projectTrack.scrollLeft;
+  dragged = false;
+  projectTrack.setPointerCapture(event.pointerId);
+  projectTrack.classList.add('is-dragging');
+});
+projectTrack.addEventListener('pointermove', (event) => {
+  if (!projectTrack.classList.contains('is-dragging')) return;
+  const distance = event.clientX - dragStartX;
+  if (Math.abs(distance) > 4) dragged = true;
+  projectTrack.scrollLeft = dragStartScroll - distance;
+});
+const stopDragging = () => projectTrack.classList.remove('is-dragging');
+projectTrack.addEventListener('pointerup', stopDragging);
+projectTrack.addEventListener('pointercancel', stopDragging);
+projectTrack.addEventListener('click', (event) => {
+  if (!dragged) return;
+  event.preventDefault();
+  event.stopPropagation();
+  dragged = false;
+}, true);
+
 const dotData = {
   'python-dots': [[45,250],[110,232],[175,190],[240,125],[305,75],[370,52],[435,40],[500,33],[565,29],[630,25],[695,23]],
   'gui-dots': [[45,252],[110,240],[175,210],[240,165],[305,125],[370,100],[435,82],[500,69],[565,61],[630,56],[695,52]],

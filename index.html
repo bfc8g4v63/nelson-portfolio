@@ -55,9 +55,12 @@
       <section class="projects section-shell" id="projects" aria-labelledby="projects-title">
         <div class="section-heading">
           <div><p class="eyebrow"><span></span> SELECTED WORK</p><h2 id="projects-title">PROJECT <em>MILESTONES</em></h2></div>
-          <p>由現場痛點出發，<br />持續交付可落地的工具與平台。<br /><span class="scroll-hint">← 左右滑動查看全部專案 →</span></p>
+          <div class="project-controls" aria-label="專案瀏覽控制">
+            <button class="project-nav" type="button" data-direction="-1" aria-label="查看前面的專案">←</button>
+            <button class="project-nav" type="button" data-direction="1" aria-label="查看後面的專案">→</button>
+          </div>
         </div>
-        <div class="project-track">
+        <div class="project-track" tabindex="0" aria-label="專案里程碑，可使用左右方向鍵瀏覽">
           <article class="project-card mint" data-project="pms" tabindex="0">
             <div class="project-top"><time>2025.04 — 2025.12</time><span class="tag done">已完成</span></div>
             <span class="project-number">01</span><div class="project-icon">⌘</div>
